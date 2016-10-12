@@ -2,9 +2,9 @@ Welcome to the oah-shell wiki!
 
 ## About **oah-shell**
 
-This is the cli used to configure oah environments.
+This is the Shell used to configure and automate provisioning of OAH(OpenAppHack) environments.
  
-The oah-shell is used to fetch the various oah-vm or oah-clusters environments that are available as public repos on https://github.com/openapphack/  
+The oah-shell can be used to fetch the various oah-vm or oah-clusters environments that are available as public repos on https://github.com/openapphack/  
 
 oah-shell enable various oah-commands which are also called as oah scripts to configure various oah environments.
 
