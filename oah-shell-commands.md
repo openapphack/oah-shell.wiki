@@ -2,7 +2,7 @@ A Shell for OAH (OPENAPPHACK).
 
 The oah shell commands are :
 
-**For client Machines**
+**On client Machines**
 ```
 oah --version // list the oah-shell version
 
@@ -37,7 +37,7 @@ oah update // do a provision of vm
 
 oah selfupdate // update oah-shell to later version
 ```
-**For host machines**
+**On host machines**
 ```
 oah --version 
 // list the oah-shell version
