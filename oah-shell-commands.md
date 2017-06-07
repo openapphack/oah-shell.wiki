@@ -74,7 +74,7 @@ oah remove {envname} // remove the current env and rollback to default oah-vm
 
 ```
 
-** OAH Meta Commands **
+**Few additional OAH Meta Commands**
 
 ```
 oah create-new-env
