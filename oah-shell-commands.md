@@ -77,11 +77,11 @@ oah remove {envname} // remove the current env and rollback to default oah-vm
 **Few additional OAH Meta Commands**
 
 ```
-oah create-new-env
+oah create-new-env {envname}
 
-oah create-new-role
+oah create-new-role {rolename}
 
-oah create-new-cluster
+oah create-new-cluster {clustername}
 
 oah push 
 
