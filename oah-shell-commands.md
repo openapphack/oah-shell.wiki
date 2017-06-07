@@ -89,4 +89,6 @@ oah remove
 
 oah pr
 
+oah publish {[role|env|cluster]} 
+
 ```
