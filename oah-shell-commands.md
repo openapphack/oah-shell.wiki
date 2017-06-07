@@ -1,4 +1,4 @@
-**A Shell for OAH (OPENAPPHACK).** 
+**A Shell for OPENAPPHACK (OAH).** 
 
 The oah shell commands are :
 
